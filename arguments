@@ -3,21 +3,19 @@ product-id = 1
 mapname = 65984001
 
 family-name = Oslomarka OSM
-series-name = Oslomarka OSM
 description = Turkart for Oslomarka med OpenStreetMap-data
-region-name = Oslomarka
 country-name = Norway
 country-abbr = NOR
 copyright-message = OpenStreetMap-bidragsytere, Vidar Bronken Gundersen, CC BY-SA
 
 reduce-point-density = 4
 reduce-point-density-polygon = 8
-remove-short-arcs
 generate-sea = extend-sea-sectors,floodblocker
 
 name-tag-list = name:no, name, nat_name, short_name, alt_name, old_name, loc_name, reg_name, int_name, official_name, informal_name, mtb:name, piste:name, addr:housename
 
-#latin1
-#lower-case
+latin1
+code-page = 1252
+lower-case
+
 ignore-osm-bounds
-#route
