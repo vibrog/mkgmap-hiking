@@ -362,7 +362,7 @@ String1=0x04,Survey
 String2=0x0f,Synfaring
 UseOrientation=N
 Xpm="32 1 2 1"
-"#   c #cc33cc"
+"#   c #ff00aa"
 "    c none"
 "   ####  ####      ####  ####   "
 [end]
@@ -1470,19 +1470,18 @@ Xpm="9 9 3 1"
 Type=0x2c14
 String1=0x04,Verify charcoal pile
 String2=0x0f,Sjekk kullmile
-Xpm="9 9 4 1"
+Xpm="9 9 3 1"
 "    c None"
-"#   c #333333"
-".   c #cccccc"
-"+   c #ff0000"
+"#   c #ff00aa"
+".   c #ffaaff"
 "   ###   "
-" .#.+.#. "
-" #..+..# "
-"#..+++..#"
-"#.+++++.#"
-"#..+++..#"
-" #..+..# "
-" .#.+.#. "
+" .#...#. "
+" #.....# "
+"#.......#"
+"#.......#"
+"#.......#"
+" #.....# "
+" .#...#. "
 "   ###   "
 [end]
 
