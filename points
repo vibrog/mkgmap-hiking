@@ -73,7 +73,7 @@ historic=charcoal_pile & fixme=* [0x2c14 resolution 23]
 historic=charcoal_pile [0x2c12 resolution 23]
 historic=sawmill | historic=mill [0x2c13 resolution 23]
 # Forlatte plasser, hustufter
-historic=croft | historic=farm [0x6419 resolution 23]
+historic=croft | historic=tenant_holding | historic=farm [0x6419 resolution 23]
 historic=ruins | building=collapsed [0x6419 resolution 24]
 
 # 0x52 - Sights
