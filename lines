@@ -1,7 +1,7 @@
 
 #piste:lit=yes | (lit=yes & piste:type=nordic) [0x35 resolution 21 continue]
-route=mtb | mtb:name=*  [0x13 resolution 23 continue]
-route=hiking [0x13 resolution 23 continue]
+route=signposted [0x10a14 resolution 23 continue]
+route=historic [0x10e13 resolution 24 continue]
 
 marked_trail=blue | trailblazed=yes [0x10e0f resolution 20-18 continue]
 marked_trail=blue | trailblazed=yes [0x10e0e resolution 21 continue]
@@ -18,15 +18,13 @@ fixme=resurvey
  & power!=*
  & railway!=*
  & waterway!=*
- [0x17 resolution 23 continue]
-route=historic
- & highway!=*
- [0x17 resolution 23 continue]
+ [0x10a17 resolution 23 continue]
+route=historic & highway!=* [0x10a17 resolution 23 continue]
 man_made=cutline
  & highway!=*
  & power!=*
  & piste:type!=*
- [0x18 resolution 23 continue]
+ [0x10a16 resolution 23 continue]
 
 piste:type=nordic
  & piste:grooming!=scooter
@@ -99,15 +97,16 @@ highway=steps [0x0e road_class=0 road_speed=0 resolution 22]
 highway=bridleway [0x0e road_class=0 road_speed=0 resolution 22]
 
 # Mop up any unrecognised highway types
+highway=proposed { delete highway }
 highway=* & area!=yes [0x06 resolution 22]
 
 natural=cliff [0x1010b resolution 22]
 barrier=wall & historic=* [0x1010d resolution 24]
-barrier=fence | barrier=wall [0x26 resolution 24]
+barrier=fence | barrier=wall | barrier=hedge [0x26 resolution 24]
 
 power=line [0x29 resolution 21]
 power=minor_line [0x29 resolution 23]
-aerialway=drag_lift | aerialway=chair_lift | aerialway=gondola [0x1010c resolution 23]
+aerialway=* [0x1010c resolution 23]
 
 railway=rail [0x14 resolution 17]
 railway=subway | railway=light_rail [0x14 resolution 21]

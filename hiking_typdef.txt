@@ -48,7 +48,7 @@ Type=0x32
 String1=0x04,Sea
 String2=0x0f,Sjø
 Xpm="0 0 1 0"
-"1   c #9bd9e9"
+"1   c #b9edff"
 [end]
 
 ; Polygon drawing level: 3
@@ -58,9 +58,8 @@ Type=0x50
 String1=0x04,Wood
 String2=0x0f,Skog
 Xpm="0 0 1 0"
-"1   c #ffffff"
+"1   c #dde6d5"
 [end]
-; #dde6d5 (skog)
 
 [_polygon]
 Type=0x4f
@@ -279,7 +278,7 @@ String1=0x04,Track
 String2=0x0f,Traktorvei
 UseOrientation=N
 Xpm="32 2 2 1"
-"#   c #222222"
+"#   c #000000"
 "    c none"
 "#############   #############   "
 "#############   #############   "
@@ -291,7 +290,7 @@ String1=0x04,Indistinct trail
 String2=0x0f,Utydelig sti
 UseOrientation=N
 Xpm="32 1 2 1"
-"#   c #222222"
+"#   c #000000"
 "    c none"
 "   ####  ####      ####  ####   "
 [end]
@@ -302,7 +301,7 @@ String1=0x04,Trail
 String2=0x0f,Sti
 UseOrientation=N
 Xpm="32 1 2 1"
-"#   c #222222"
+"#   c #000000"
 "    c none"
 "  ######  ######  ######  ######"
 [end]
@@ -313,7 +312,7 @@ String1=0x04,Marked trail
 String2=0x0f,Merket sti
 UseOrientation=N
 Xpm="32 5 2 1"
-"#   c #0546ad"
+"#   c #0e3ccc"
 "    c none"
 "   ###     ###     ###     ###  "
 "  #####   #####   #####   ##### "
@@ -326,41 +325,55 @@ Xpm="32 5 2 1"
 Type=0x10e0f
 String1=0x04,Marked trail
 String2=0x0f,Merket sti
-UseOrientation=N
 LineWidth=1
 UseOrientation=N
 Xpm="0 0 1 0"
-"#   c #0546ad"
+"#   c #0e3ccc"
 [end]
 
 [_line]
-Type=0x13
-String1=0x04,MTB route
-String2=0x0f,MTB route
+Type=0x10a14
+String1=0x04,Signposted trail
+String2=0x0f,Skiltet sti
+UseOrientation=N
+Xpm="32 5 2 1"
+"#   c #005862"
+"    c none"
+"   ###     ###     ###     ###  "
+"  #####   #####   #####   ##### "
+"  #####   #####   #####   ##### "
+"  #####   #####   #####   ##### "
+"   ###     ###     ###     ###  "
+[end]
+
+[_line]
+Type=0x10e13
+String1=0x04,Historic road
+String2=0x0f,Gammelt veifar
 LineWidth=4
 UseOrientation=N
 Xpm="0 0 1 0"
-"#   c #b3df5c"
+"#   c #bbef1f"
 [end]
 
 [_line]
-Type=0x17
+Type=0x10a17
 String1=0x04,Survey
 String2=0x0f,Synfaring
 UseOrientation=N
 Xpm="32 1 2 1"
-"#   c #dd88dd"
+"#   c #cc33cc"
 "    c none"
 "   ####  ####      ####  ####   "
 [end]
 
 [_line]
-Type=0x18
+Type=0x10a16
 String1=0x04,Tow/cutline
 String2=0x0f,Slep/gate
 UseOrientation=N
 Xpm="32 1 2 1"
-"#   c #dd88dd"
+"#   c #b0b0b0"
 "    c none"
 "  ############    ############  "
 [end]
@@ -441,7 +454,6 @@ Xpm="32 5 2 1"
 "   ##      ##      ##      ##   "
 "                                "
 [end]
-; alternativ til #f90025: #c31e28
 
 [_line]
 Type=0x35
@@ -1451,6 +1463,26 @@ Xpm="9 9 3 1"
 "#.......#"
 " #.....# "
 " .#...#. "
+"   ###   "
+[end]
+
+[_point]
+Type=0x2c14
+String1=0x04,Verify charcoal pile
+String2=0x0f,Sjekk kullmile
+Xpm="9 9 4 1"
+"    c None"
+"#   c #333333"
+".   c #cccccc"
+"+   c #ff0000"
+"   ###   "
+" .#.+.#. "
+" #..+..# "
+"#..+++..#"
+"#.+++++.#"
+"#..+++..#"
+" #..+..# "
+" .#.+.#. "
 "   ###   "
 [end]
 

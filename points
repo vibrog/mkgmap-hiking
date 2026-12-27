@@ -50,9 +50,10 @@ information=guidepost & hiking=yes & ski=yes [0x4c05 resolution 23]
 information=guidepost & hiking!=*  & ski=yes [0x4c06 resolution 23]
 
 # 0x2f - Transportation
+# TODO: Ny tagging av kollektivtransport
 highway=bus_stop | amenity=bus_station [0x2f08 resolution 23]
 amenity=parking & hiking=yes [0x2f0b resolution 21]
-amenity=parking [0x2f0b resolution 24]
+amenity=parking & access!=private [0x2f0b resolution 24]
 railway=station [0x2f18 resolution 21]
 railway=halt [0x2f18 resolution 22]
 # man_made=raft [0x2f20 resolution 24]
@@ -62,12 +63,18 @@ railway=halt [0x2f18 resolution 22]
 amenity=place_of_worship & hiking=yes [0x2c0c resolution 21]
 amenity=place_of_worship [0x2c0b resolution 24]
 tourism=attraction [0x2c04 resolution 23]
+# Kulturminner
+historic=* & name=* {name '${name}'}
 # Fornminner: Gravrøys, bygdeborg
 historic=archaeological_site [0x2c0e resolution 24]
 # Tidligere næring i utmark: Seter, sagbruk, mølle, kullmile
 historic=shieling [0x2c11 resolution 23]
+historic=charcoal_pile & fixme=* [0x2c14 resolution 23]
 historic=charcoal_pile [0x2c12 resolution 23]
 historic=sawmill | historic=mill [0x2c13 resolution 23]
+# Forlatte plasser, hustufter
+historic=croft | historic=farm [0x6419 resolution 23]
+historic=ruins | building=collapsed [0x6419 resolution 24]
 
 # 0x52 - Sights
 tourism=viewpoint & man_made=tower [0x5201 resolution 21]
@@ -81,9 +88,6 @@ man_made=cairn | historic=memorial | historic=monument
  | boundary=marker | historic=boundary_stone [0x6417 resolution 23]
 # Private navngitte hytter
 building=cabin & name=* [0x6402 resolution 23]
-# Forlatte plasser, hustufter
-historic=croft | historic=farm [0x6419 resolution 23]
-historic=ruins | building=collapsed [0x6419 resolution 24]
 
 # 0x65 - Geographical (water-based)
 waterway=waterfall | natural=waterfall [0x6508 resolution 24]
@@ -92,9 +96,9 @@ waterway=waterfall | natural=waterfall [0x6508 resolution 24]
 natural=peak [0x6616 resolution 21]
 natural=cave_entrance [0x6608 resolution 24]
 natural=* & shelter=yes [0x6608 resolution 24]
-natural=stone & (name=* | website=*) [0x6614 resolution 22]
+natural=stone & name=* [0x6614 resolution 22]
 natural=stone [0x6614 resolution 24]
-natural=tree & (name=* | website=*) [0x6618 resolution 22]
+natural=tree & name=* [0x6618 resolution 22]
 natural=tree [0x6618 resolution 24]
 
 # 0x25 - Barriers
