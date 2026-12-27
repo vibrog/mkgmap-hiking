@@ -308,7 +308,7 @@ Xpm="32 1 2 1"
 [end]
 
 [_line]
-Type=0x0f
+Type=0x10e0e
 String1=0x04,Marked trail
 String2=0x0f,Merket sti
 UseOrientation=N
