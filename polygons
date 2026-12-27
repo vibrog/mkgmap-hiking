@@ -10,10 +10,10 @@ amenity=university | amenity=college
  | amenity=school | amenity=kindergarten
  [0x0a resolution 21]
 
-landuse=retail [0x08 resolution 21]
+landuse=retail | landuse=commercial [0x08 resolution 21]
 amenity=hospital | healthcare=* [0x08 resolution 21]
 
-landuse=industrial | landuse=commercial [0x0c resolution 21]
+landuse=industrial [0x0c resolution 21]
 landuse=quarry| landuse=brownfield | landuse=landfill [0x0c resolution 21]
 
 landuse=farm | landuse=farmland [0x4e resolution 20]
